@@ -1,0 +1,67 @@
+@font-face{font-family:Bricolage;src:url(fonts/bricolage.woff2) format('woff2');font-weight:200 800;font-display:swap}
+@font-face{font-family:Figtree;src:url(fonts/figtree.woff2) format('woff2');font-weight:300 900;font-display:swap}
+:root{--bg:#eef3ee;--card:#fff;--ink:#10241d;--dim:#53665d;--acc:#0f6a53;--on:#fff;--soft:#d9ebe2;--line:#d0dbd3;--hot:#c4501a;--k:#c4501a;--p:#0f6a53;--c:#a87908;--fa:#7a4fa3;color-scheme:light}
+:root[data-theme=dark]{--bg:#0c1613;--card:#15231e;--ink:#eaf4ef;--dim:#9fb5ab;--acc:#5fd0ab;--on:#06231a;--soft:#1e3a31;--line:#2a3f37;--hot:#ff9258;--k:#ff9258;--p:#5fd0ab;--c:#eac04f;--fa:#c39be8;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+h1,h2,h3{font-family:Bricolage,Figtree,sans-serif;font-weight:750;line-height:1.12;margin:0;letter-spacing:-.015em;text-wrap:balance;overflow-wrap:break-word}h1{font-size:32px}h2{font-size:26px}h3{font-size:19px}p{margin:0}a{color:var(--acc)}
+button,input,select,textarea{font:inherit;color:inherit}
+button,.btn{cursor:pointer;border:0;background:var(--soft);border-radius:12px;min-height:46px;padding:8px 16px;font-weight:650;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;color:inherit}
+.pri{background:var(--acc);color:var(--on)}button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}#main:focus{outline:0}
+input,select,textarea{width:100%;background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;min-height:46px}
+svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.dim{color:var(--dim);font-size:15px}.err{color:var(--hot);font-weight:600;min-height:1.5em;margin-top:6px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.nw{flex-wrap:nowrap}.sp{justify-content:space-between}.wide{width:100%;margin-top:10px}.nw>button{flex:none}.ic{width:46px;padding:0;flex:none}
+label.f{display:block;margin:12px 0 4px;font-weight:650}
+.box{background:var(--card);border-radius:18px;padding:16px;margin:12px 0}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:0 10px;align-items:end}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Login */
+#login{min-height:100vh;display:grid;place-items:center;padding:20px}#lf{width:min(380px,100%);background:var(--card);border-radius:22px;padding:28px}#lf img{border-radius:20px;margin-bottom:12px}
+/* Aufbau */
+main{max-width:1120px;margin:auto;padding:18px 16px calc(110px + env(safe-area-inset-bottom))}
+nav{position:fixed;inset:auto 0 0;background:var(--card);border-top:1px solid var(--line);z-index:5;padding:4px 4px calc(4px + env(safe-area-inset-bottom))}
+.brand{display:none}#nav{display:grid;grid-template-columns:repeat(5,1fr);max-width:620px;margin:auto}
+#nav a{display:flex;flex-direction:column;align-items:center;gap:1px;padding:7px 0 5px;font-size:12.5px;font-weight:600;color:var(--dim);text-decoration:none;border-radius:12px;position:relative}
+#nav a.a{color:var(--acc);font-weight:750}#nav i{position:absolute;top:2px;left:calc(50% + 6px);background:var(--hot);color:#fff;font-style:normal;font-size:11px;line-height:18px;min-width:18px;border-radius:9px;text-align:center;padding:0 4px}[data-theme=dark] #nav i{color:#2a1002}
+@media(min-width:900px){main{margin-left:232px;padding:28px 32px 60px}nav{inset:0 auto 0 0;width:220px;border:0;padding:20px 12px}.brand{display:flex;gap:10px;align-items:center;font:750 20px Bricolage;color:var(--ink);text-decoration:none;margin:0 6px 20px}.brand img{border-radius:9px}#nav{display:block}#nav a{flex-direction:row;gap:12px;font-size:16px;padding:12px}#nav a.a{background:var(--soft)}#nav i{position:static;margin-left:auto}}
+/* Rezepte */
+.hero{position:relative;border-radius:22px;overflow:hidden;display:block;color:#fff;text-decoration:none;margin:14px 0 6px;aspect-ratio:16/10;max-height:380px;width:100%}.hero .pic{position:absolute;inset:0;height:100%}
+.hero div{position:absolute;inset:auto 0 0;padding:70px 18px 16px;background:linear-gradient(transparent,#06140fe0)}.hero h2{font-size:clamp(26px,5vw,38px)}.hero p{font-weight:600}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0;scrollbar-width:none}.chips button{flex:none;border-radius:99px;background:var(--card);border:1.5px solid var(--line);min-height:44px}.chips .a{background:var(--acc);color:var(--on);border-color:var(--acc)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:16px;padding:4px 0}
+.card{position:relative;background:var(--card);border-radius:18px;overflow:hidden}.card a{display:block;color:inherit;text-decoration:none}.card .t{padding:11px 14px 14px}.card h3{margin-bottom:5px}
+.pic{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:var(--soft)}.nopic{display:grid;place-items:center;color:var(--acc);font:800 64px Bricolage}
+.meta{display:flex;flex-wrap:wrap;gap:2px 12px;color:var(--dim);font-size:15px}.meta b{color:var(--p);font-weight:700}
+.fav{position:absolute;top:8px;right:8px;width:46px;padding:0;border-radius:99px;background:var(--card);color:var(--hot)}.fav[aria-pressed=true] svg{fill:currentColor}
+@media(max-width:560px){.grid{grid-template-columns:1fr 1fr;gap:10px}.card h3{font-size:16.500px}.card .t{padding:9px 10px 12px}.meta{font-size:13.500px;gap:0 8px}.pic{aspect-ratio:1}.hero .pic{aspect-ratio:auto}}
+/* Rezeptseite */
+.det{display:grid;gap:0 24px}.det>.top{border-radius:22px;overflow:hidden}.det .top .pic{aspect-ratio:16/10}
+@media(min-width:900px){.det{grid-template-columns:1fr 1fr;align-items:start}}
+ul.l{list-style:none;margin:8px 0 0;padding:0}ul.l li{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line)}ul.l li:last-child{border:0}ul.l b{text-align:right;white-space:nowrap}
+ul.l label{display:flex;gap:12px;align-items:center;flex:1;cursor:pointer;min-height:32px}input[type=checkbox]{width:26px;height:26px;min-height:0;flex:none;accent-color:var(--acc)}ul.l input:checked+span{text-decoration:line-through;opacity:.5}
+.step{display:grid;grid-template-columns:34px 1fr;gap:10px;margin-top:14px}.step>b{font:750 26px/1 Bricolage;color:var(--acc)}
+.pers button{width:46px;padding:0;font-size:22px}.pers b{min-width:1.4em;text-align:center;font-size:20px}
+.tag{display:inline-block;background:var(--soft);border-radius:8px;padding:3px 10px;font-size:15px;font-weight:650}
+/* Nährwerte */
+.nut{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0}.nut div{border-left:4px solid var(--k);padding-left:9px}.nut div:nth-child(2){border-color:var(--p)}.nut div:nth-child(3){border-color:var(--c)}.nut div:nth-child(4){border-color:var(--fa)}.nut b{display:block;font:750 23px/1.1 Bricolage;font-variant-numeric:tabular-nums}.nut span{font-size:13px;color:var(--dim);line-height:1.2;display:block;overflow-wrap:anywhere}
+.goal{margin-top:14px}.goal .row{font-variant-numeric:tabular-nums}.goal i{display:block;height:12px;border-radius:9px;background:var(--line);overflow:hidden;margin-top:5px}.goal i:before{content:'';display:block;height:100%;width:var(--w);background:var(--col);border-radius:9px}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;align-items:end;height:150px;margin-top:12px}.week button{flex-direction:column;justify-content:flex-end;height:100%;padding:0;background:none;gap:4px;font-size:13px;font-weight:600}.week i{width:100%;max-width:38px;min-height:3px;height:calc(var(--h)*1px);background:var(--p);opacity:.55;border-radius:7px 7px 3px 3px}.week .a i{opacity:1}.week .a{color:var(--acc)}
+.sub{color:var(--dim);font-size:14.500px;display:block}
+.plan{display:grid;grid-template-columns:84px 1fr;gap:8px;align-items:center;margin-top:10px}
+@media(min-width:900px){.days{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}}
+/* Lebensmittel-Dialog */
+dialog{border:0;padding:16px 16px calc(16px + env(safe-area-inset-bottom));background:var(--bg);color:var(--ink);width:min(520px,100%);max-width:none;border-radius:22px;max-height:92dvh;overflow:auto;overscroll-behavior:contain}dialog::backdrop{background:#04100ba6}
+@media(max-width:600px){dialog{margin:auto 0 0;width:100%;border-radius:22px 22px 0 0;min-height:60dvh}}
+.dh{display:flex;gap:10px;align-items:center;margin-bottom:14px}.dh h2{flex:1;font-size:22px}.scan{flex:none}
+.fl{list-style:none;margin:12px 0 0;padding:0}.fr{width:100%;display:block;text-align:left;background:var(--card);margin-bottom:6px;padding:10px 14px;font-weight:400}.fr b{display:block;font-weight:650}.fr span{color:var(--dim);font-size:14.500px}
+.cam{position:relative;border-radius:18px;overflow:hidden;background:#000;aspect-ratio:4/3;margin-bottom:10px}.cam video{width:100%;height:100%;object-fit:cover;display:block}.cam i{position:absolute;inset:30% 9%;border:3px solid #fff;border-radius:14px;box-shadow:0 0 0 999px #0007}.cam button{position:absolute;right:10px;bottom:10px;background:#fff;color:#10241d}
+#codef{margin-top:12px}.big{font:750 34px Bricolage;text-align:center}.quick{margin-top:8px}.quick button{flex:1;padding:6px 4px;min-width:56px}
+/* Kochmodus */
+body.cooking{overflow:hidden}#cook{position:fixed;inset:0;background:var(--bg);z-index:10;overflow:auto;padding:max(12px,env(safe-area-inset-top)) 16px 34vh}#cook>div{max-width:760px;margin:auto}
+#cook h2{font-size:clamp(32px,7vw,52px);margin:18px 0 12px}#cook .tx{font-size:clamp(21px,3.6vw,28px);line-height:1.42;margin-top:12px}.bar{display:flex;gap:4px;margin-top:12px}.bar i{flex:1;height:8px;border-radius:9px;background:var(--line)}.bar .d{background:var(--acc)}
+#cook .big2{min-height:62px;font-size:20px}
+#dock{position:fixed;left:8px;right:8px;bottom:calc(74px + env(safe-area-inset-bottom));z-index:12;max-width:620px;margin:auto;background:var(--card);border:2px solid var(--acc);border-radius:16px;padding:4px 12px;max-height:30vh;overflow:auto}#dock:empty{display:none}.cooking #dock{bottom:calc(8px + env(safe-area-inset-bottom))}@media(min-width:900px){#dock{bottom:14px}}
+.tm{display:flex;gap:8px;align-items:center;padding:4px 0}.tm span{flex:1;line-height:1.2}.tm b{font:750 25px Bricolage;font-variant-numeric:tabular-nums}.tm.x{color:var(--hot);animation:p 1s infinite}@keyframes p{50%{opacity:.45}}
+#toast{position:fixed;left:50%;top:calc(14px + env(safe-area-inset-top));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:11px 20px;border-radius:14px;z-index:30;font-weight:650;width:max-content;max-width:92%;text-align:center;pointer-events:none}#toast:empty{display:none}

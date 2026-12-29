@@ -1,0 +1,4 @@
+{ "name": "Flo's Kitchen", "short_name": "Flo's Kitchen", "lang": "de", "start_url": "./", "scope": "./", "display": "standalone",
+  "background_color": "#10201b", "theme_color": "#0f5c49",
+  "icons": [ { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" }, { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" } ],
+  "shortcuts": [ { "name": "Produkt scannen", "url": "./#scan" }, { "name": "Einkaufsliste", "url": "./#einkauf" } ] }
